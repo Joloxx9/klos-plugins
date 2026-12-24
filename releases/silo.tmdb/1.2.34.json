@@ -1,0 +1,98 @@
+{
+  "manifest": {
+    "plugin_id": "silo.tmdb",
+    "version": "1.2.34",
+    "silo_api_version": "v1",
+    "supported_platforms": [
+      {
+        "os": "darwin",
+        "arch": "arm64"
+      },
+      {
+        "os": "freebsd",
+        "arch": "amd64"
+      },
+      {
+        "os": "freebsd",
+        "arch": "arm64"
+      },
+      {
+        "os": "linux",
+        "arch": "amd64"
+      },
+      {
+        "os": "linux",
+        "arch": "arm64"
+      }
+    ],
+    "capabilities": [
+      {
+        "type": "metadata_provider.v1",
+        "id": "tmdb",
+        "display_name": "TMDB",
+        "description": "The Movie Database — metadata for movies and TV series.",
+        "metadata": {
+          "default_priority": {
+            "episode": 3,
+            "movie": 2,
+            "season": 3,
+            "series": 3
+          },
+          "episode_orders": true
+        }
+      },
+      {
+        "type": "image_resolver.v1",
+        "id": "tmdb",
+        "display_name": "TMDB Images",
+        "description": "Resolves tmdb:// image paths to The Movie Database image URLs.",
+        "metadata": {
+          "priority": 100,
+          "schemes": [
+            "tmdb"
+          ]
+        }
+      }
+    ],
+    "presentation": {
+      "display_name": "TMDB Metadata",
+      "summary": "Fetch movie and TV metadata and artwork from The Movie Database.",
+      "description_markdown": "Provides metadata for movies, series, seasons, and episodes, plus image resolution for TMDB artwork stored by Silo. It is a general-purpose first-party provider for movie and television libraries.",
+      "setup_markdown": "TMDB Metadata is installed as a default Silo plugin. Add or enable **TMDB** in a library's metadata provider chain; no plugin-specific configuration is required.",
+      "homepage_url": "https://www.themoviedb.org",
+      "source_url": "https://github.com/Joloxx9/klos-plugin-metadata-tmdb",
+      "support_url": "https://github.com/Joloxx9/klos-plugin-metadata-tmdb/issues",
+      "changelog_url": "https://github.com/Joloxx9/klos-plugin-metadata-tmdb/releases",
+      "publisher_name": "Silo",
+      "publisher_url": "https://github.com/Silo-Server",
+      "license_spdx": "AGPL-3.0-or-later"
+    }
+  },
+  "repo_url": "https://github.com/Joloxx9/klos-plugin-metadata-tmdb",
+  "checksums_url": "https://github.com/Joloxx9/klos-plugin-metadata-tmdb/releases/download/v1.2.34/checksums.txt",
+  "bundle_url": "https://github.com/Joloxx9/klos-plugin-metadata-tmdb/releases/download/v1.2.34/plugin.sigstore.json",
+  "binaries": {
+    "darwin/arm64": {
+      "url": "https://github.com/Joloxx9/klos-plugin-metadata-tmdb/releases/download/v1.2.34/plugin-darwin-arm64",
+      "checksum": "b0b580f2f9b3372d4856f8c7fd492597511ed21252ffec8bde540e9b0db209cf"
+    },
+    "freebsd/amd64": {
+      "url": "https://github.com/Joloxx9/klos-plugin-metadata-tmdb/releases/download/v1.2.34/plugin-freebsd-amd64",
+      "checksum": "fbf6040956370fc3e345ae4a84c97fb18c7a5b66ac6c5f1d78689c5db1562013"
+    },
+    "freebsd/arm64": {
+      "url": "https://github.com/Joloxx9/klos-plugin-metadata-tmdb/releases/download/v1.2.34/plugin-freebsd-arm64",
+      "checksum": "0e216670bcd73bfe34345a583e0499b344cec92be87ce063bc1c2685b1fcbe34"
+    },
+    "linux/amd64": {
+      "url": "https://github.com/Joloxx9/klos-plugin-metadata-tmdb/releases/download/v1.2.34/plugin-linux-amd64",
+      "checksum": "b5a3284c8c6f372b1d5a0f033677589066687dd72731734210a1e80219e9c563"
+    },
+    "linux/arm64": {
+      "url": "https://github.com/Joloxx9/klos-plugin-metadata-tmdb/releases/download/v1.2.34/plugin-linux-arm64",
+      "checksum": "afd2a98b38938979e1fd753c6aad73ca903a6c36e1149a36e5bb0f98d69296e4"
+    }
+  },
+  "tag": "v1.2.34",
+  "source_commit": "6b5188480a82228b8032958bfd3722697ea28755"
+}
