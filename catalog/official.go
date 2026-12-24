@@ -10,23 +10,23 @@ import "fmt"
 // Silo server keeps its own copy of this table; add a first-party plugin to
 // both.
 var officialPluginRepos = map[string]string{
-	"silo.audiobook-metadata":    "Silo-Server/silo-plugin-metadata-audiobook",
-	"silo.auth.ldap":             "Silo-Server/silo-plugin-auth-ldap",
-	"silo.auth.oidc":             "Silo-Server/silo-plugin-auth-oidc",
-	"silo.autoscan.arr":          "Silo-Server/silo-plugin-autoscan-arr",
-	"silo.ebook-metadata":        "Silo-Server/silo-plugin-metadata-ebook",
-	"silo.manga-metadata":        "Silo-Server/silo-plugin-metadata-manga",
-	"silo.mdblist":               "Silo-Server/silo-plugin-metadata-mdblist",
-	"silo.sportarr":              "Silo-Server/silo-plugin-metadata-sportarr",
-	"silo.theintrodb":            "Silo-Server/silo-plugin-markers-theintrodb",
-	"silo.tmdb":                  "Silo-Server/silo-plugin-metadata-tmdb",
-	"silo.tvdb":                  "Silo-Server/silo-plugin-metadata-tvdb",
-	"silo.watchprovider.floppy":  "Silo-Server/silo-plugin-watchprovider-floppy",
-	"silo.watchprovider.mdblist": "Silo-Server/silo-plugin-watchprovider-mdblist",
-	"silo.watchprovider.simkl":   "Silo-Server/silo-plugin-watchprovider-simkl",
+	"silo.audiobook-metadata":    "Joloxx9/klos-plugin-metadata-audiobook",
+	"silo.auth.ldap":             "Joloxx9/klos-plugin-auth-ldap",
+	"silo.auth.oidc":             "Joloxx9/klos-plugin-auth-oidc",
+	"silo.autoscan.arr":          "Joloxx9/klos-plugin-autoscan-arr",
+	"silo.ebook-metadata":        "Joloxx9/klos-plugin-metadata-ebook",
+	"silo.manga-metadata":        "Joloxx9/klos-plugin-metadata-manga",
+	"silo.mdblist":               "Joloxx9/klos-plugin-metadata-mdblist",
+	"silo.sportarr":              "Joloxx9/klos-plugin-metadata-sportarr",
+	"silo.theintrodb":            "Joloxx9/klos-plugin-markers-theintrodb",
+	"silo.tmdb":                  "Joloxx9/klos-plugin-metadata-tmdb",
+	"silo.tvdb":                  "Joloxx9/klos-plugin-metadata-tvdb",
+	"silo.watchprovider.floppy":  "Joloxx9/klos-plugin-watchprovider-floppy",
+	"silo.watchprovider.mdblist": "Joloxx9/klos-plugin-watchprovider-mdblist",
+	"silo.watchprovider.simkl":   "Joloxx9/klos-plugin-watchprovider-simkl",
 	// The repository is archived and the plugin is not in the catalog. The ID
 	// stays bound so no other repository can publish under it.
-	"silo.watchprovider.trakt": "Silo-Server/silo-plugin-watchprovider-trakt",
+	"silo.watchprovider.trakt": "Joloxx9/klos-plugin-watchprovider-trakt",
 }
 
 // CheckOfficialRepo refuses a plugin ID that is not official, or one published
